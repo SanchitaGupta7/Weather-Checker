@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <h1>Weather Explorer</h1>
+        <h3>Stay updated with the latest weather conditions</h3>
+        <div id="search">
+            <input type="search" id="search_bar" placeholder="Enter country/city" value="">
+            <button>Search</button>
+        </div>
+        <div id="display">
+            <h6>India</h6>
+            <div id="inner">
+                <div id="icon"></div>
+                <div class="msg">
+                    <p id="temp"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Temperature: </p>
+                    <p id="des"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Description: </p>
+                    <p id="ws"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Wind Speed: </p>
+                    <p id="wd"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Wind Direction: </p>
+                </div>
+                <div class="msg">
+                    <p id="sr"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sunrise: </p>
+                    <p id="ss"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sunset: </p>
+                    <p id="mr"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Moonrise: </p>
+                    <p id="ms"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Moonset: </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
